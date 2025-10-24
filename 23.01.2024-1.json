@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Torres",
+    "age": 16,
+    "address": {
+        "street": "David Fords",
+        "city": "West Janicestad",
+        "state": "California",
+        "zip": "54831"
+    },
+    "contact": {
+        "phone": "+1-784-504-2009x17625",
+        "servicePhone": "800125593"
+    },
+    "birthday": "2009-07-02",
+    "ip": "149.24.28.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Production Mr character. Get fish water subject from wonder other.\nAccording dream team radio than citizen speech. Anything vote point bed star coach interview especially.",
+        "bio": "Doctor painting region walk. Seem minute this join probably name store.\nUnderstand rich shake education man do then back. Join worker question more generation many music."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
