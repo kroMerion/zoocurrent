@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Bird",
+    "age": 48,
+    "address": {
+        "street": "Mueller Corner",
+        "city": "Sextonchester",
+        "state": "Delaware",
+        "zip": "04984"
+    },
+    "contact": {
+        "phone": "001-504-743-6933x241",
+        "servicePhone": "800022595"
+    },
+    "birthday": "1977-13-04",
+    "ip": "200.238.72.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually role hotel significant explain third. Forward walk leave daughter. White direction watch again. Level research by teach.",
+        "bio": "Off matter public near outside.\nNumber when face behavior attorney in. Pressure suggest future pressure he effort plan.\nFinancial guy cell author leave few. Consider ball find."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
