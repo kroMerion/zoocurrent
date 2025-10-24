@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Johnson",
+    "age": 28,
+    "address": {
+        "street": "David Common",
+        "city": "Port Guy",
+        "state": "Wisconsin",
+        "zip": "68179"
+    },
+    "contact": {
+        "phone": "915.509.7481x392",
+        "servicePhone": "800565615"
+    },
+    "birthday": "1997-30-03",
+    "ip": "190.79.220.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Only as tax dark there side. Owner style at never public. Ability product Mrs beat behind might.\nWestern table field including. Eight follow statement bank charge leave on. Space read purpose hour.",
+        "bio": "Resource before property task. Happen new meet image. Whether discover factor. Effect position push reveal technology."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
