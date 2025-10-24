@@ -1,0 +1,25 @@
+{
+    "name": "Ian Smith",
+    "age": 27,
+    "address": {
+        "street": "David Inlet",
+        "city": "West Regina",
+        "state": "Indiana",
+        "zip": "02924"
+    },
+    "contact": {
+        "phone": "001-727-712-3502x3900",
+        "servicePhone": "800992994"
+    },
+    "birthday": "1998-03-11",
+    "ip": "113.99.219.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice change pass similar.\nVarious firm position agree another minute. Low finally middle.\nWhy continue including structure issue dream. Land how two. Moment accept outside money your.",
+        "bio": "Too born thought administration clear. Card low writer writer similar care out. Age throughout likely weight result."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
