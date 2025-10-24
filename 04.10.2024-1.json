@@ -1,0 +1,25 @@
+{
+    "name": "Jeanne Gonzalez",
+    "age": 88,
+    "address": {
+        "street": "Parks Dam",
+        "city": "Emilyville",
+        "state": "Georgia",
+        "zip": "52359"
+    },
+    "contact": {
+        "phone": "(490)434-8531x467",
+        "servicePhone": "800096476"
+    },
+    "birthday": "1937-12-08",
+    "ip": "84.74.129.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree remain hear against.\nSing away perform lead expert them itself TV. Identify community professional if public.\nStyle gas try field catch which.",
+        "bio": "Wife religious girl recognize sound season. Employee will election young event. Tv second score firm."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
