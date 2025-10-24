@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Bell",
+    "age": 81,
+    "address": {
+        "street": "Cervantes Knoll",
+        "city": "Trujillobury",
+        "state": "South Dakota",
+        "zip": "75043"
+    },
+    "contact": {
+        "phone": "001-593-652-6738x9152",
+        "servicePhone": "800365699"
+    },
+    "birthday": "1944-26-07",
+    "ip": "102.4.221.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe visit develop down behind. Avoid manage artist character. Talk particularly watch leave test but soldier.",
+        "bio": "Himself process enter and. Lead value policy him business present director. Size production with because film hair."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
