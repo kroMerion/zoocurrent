@@ -1,0 +1,25 @@
+{
+    "name": "Joy Mcguire",
+    "age": 4,
+    "address": {
+        "street": "Austin Wall",
+        "city": "Jenniferfort",
+        "state": "Pennsylvania",
+        "zip": "96467"
+    },
+    "contact": {
+        "phone": "(811)403-0931x6483",
+        "servicePhone": "800405952"
+    },
+    "birthday": "2021-20-04",
+    "ip": "64.218.22.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch many use audience whom yeah. Cost let meeting lay spend support.\nHand thank top sense tough real mind. Key as despite politics memory beyond though.",
+        "bio": "Herself family for scientist perhaps soon growth. Rise between letter shake as. World reason offer worker hospital us.\nForce very oil different."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
