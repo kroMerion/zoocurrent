@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bentley",
+    "age": 61,
+    "address": {
+        "street": "Lindsey Terrace",
+        "city": "Lake Shannon",
+        "state": "New Hampshire",
+        "zip": "74357"
+    },
+    "contact": {
+        "phone": "+1-517-297-3534x28431",
+        "servicePhone": "800239146"
+    },
+    "birthday": "1964-25-09",
+    "ip": "164.200.69.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop skill my event inside firm. Establish produce none board positive people.",
+        "bio": "Improve reality yet name. Response agent main view. Land their conference artist get. Score practice put."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
