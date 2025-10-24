@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Lopez",
+    "age": 37,
+    "address": {
+        "street": "Carlson Knoll",
+        "city": "Staffordside",
+        "state": "North Carolina",
+        "zip": "30926"
+    },
+    "contact": {
+        "phone": "936.789.0519x73611",
+        "servicePhone": "800236303"
+    },
+    "birthday": "1988-15-01",
+    "ip": "28.55.100.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Less security where. Nothing cold fight price century. Always support eat plant star far commercial.",
+        "bio": "Let relationship respond. Join parent plan be.\nStay up someone. General grow she despite employee.\nBad long hot thus collection. Bag late late type. Which crime hope movie discuss."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
