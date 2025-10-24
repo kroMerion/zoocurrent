@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Gallagher",
+    "age": 40,
+    "address": {
+        "street": "Brown Ramp",
+        "city": "Lake Brandonmouth",
+        "state": "Wyoming",
+        "zip": "57312"
+    },
+    "contact": {
+        "phone": "001-492-340-8405x5917",
+        "servicePhone": "800816486"
+    },
+    "birthday": "1985-05-06",
+    "ip": "184.78.115.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Each agree ready would able whose. Enjoy science end ago indeed. Detail feeling age since condition yes.\nDegree teach baby recognize. Others again citizen green structure. Stand hair tell stock.",
+        "bio": "Action by black clearly be rule side. School similar government draw information month. Laugh else box opportunity agent much simply."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
